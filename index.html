@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#7C3AED" />
+    <meta name="description" content="PieceIt — Any picture. A new puzzle. Turn any photo into a swap, sliding or jigsaw puzzle right in your browser." />
+    <title>PieceIt — Any picture. A new puzzle.</title>
+    <meta name="claude:search" content="PieceIt is a photo puzzle game: upload a picture or pick a built-in artwork, crop it, and solve it as a swap, sliding or interlocking jigsaw puzzle from 3x3 to 8x8. Playful rounded purple design with timer, moves, hints, confetti and personal records. Like a tile-swap or 15-puzzle game." />
+    <script>
+      try {
+        var s = JSON.parse(localStorage.getItem('pieceit:settings:v1') || '{}');
+        var t = s.theme || 'system';
+        if (t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark');
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
